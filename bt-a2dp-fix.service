@@ -1,0 +1,14 @@
+[Unit]
+Description=Bluetooth A2DP stutter fix for Apple Silicon
+After=bluetooth.target
+Wants=bluetooth.target
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/bt-a2dp-fix.sh
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
+
